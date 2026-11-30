@@ -7,3 +7,15 @@ frontend/dist/
 frontend/.env
 backend/.env
 .DS_Store
+
+# Python environments
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Uploaded user datasets
+backend/data/current_upload.csv
+
+# Environment secrets
+.env
+backend/.env
