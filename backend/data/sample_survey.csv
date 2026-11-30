@@ -1,0 +1,601 @@
+respondent_id,age,region,brand,satisfaction,completion_seconds,purchase_intent,feedback,survey_date
+R0001,65,East,Nova,1,308,Yes,Battery drains too quickly during the day.,2026-11-17
+R0002,55,West,Aster,1,110,Yes,Battery drains too quickly during the day.,2026-10-14
+R0003,53,South,Luma,2,305,No,Battery drains too quickly during the day.,2026-11-07
+R0004,66,South,Luma,3,428,No,Battery lasts all day and feels reliable.,2026-10-10
+R0005,24,North,Luma,2,179,No,Customer support was difficult to reach.,2026-11-24
+R0006,69,North,Luma,3,629,Yes,Battery drains too quickly during the day.,2026-10-25
+R0007,58,East,Nova,1,801,Yes,Customer support was difficult to reach.,2026-10-03
+R0008,23,South,Aster,2,469,No,Customer support was difficult to reach.,2026-10-30
+R0009,41,East,Nova,3,766,No,The design is clean and performance is smooth.,2026-11-14
+R0010,52,South,Nova,1,553,No,Price feels too high for what is offered.,2026-10-18
+R0011,61,East,Aster,5,314,Yes,"Great value for the price, easy to recommend.",2026-11-21
+R0012,35,North,Nova,3,660,Maybe,Customer support was difficult to reach.,2026-10-21
+R0013,43,West,Nova,2,351,Yes,Performance slows down after a few weeks.,2026-10-16
+R0014,65,West,Luma,5,450,Yes,The design is clean and performance is smooth.,2026-10-09
+R0015,23,North,Aster,5,236,Maybe,Support resolved my issue quickly.,2026-10-11
+R0016,42,West,Luma,4,621,No,Battery lasts all day and feels reliable.,2026-11-05
+R0017,61,East,Orion,1,194,No,Battery drains too quickly during the day.,2026-10-28
+R0018,18,East,Nova,2,599,Yes,Performance slows down after a few weeks.,2026-11-25
+R0019,27,East,Nova,3,632,Maybe,Support resolved my issue quickly.,2026-10-01
+R0020,49,North,Aster,5,451,No,The design is clean and performance is smooth.,2026-10-16
+R0021,54,North,Aster,1,829,No,Price feels too high for what is offered.,2026-11-22
+R0022,26,West,Nova,1,351,Maybe,Price feels too high for what is offered.,2026-11-25
+R0023,31,South,Orion,5,488,Maybe,Support resolved my issue quickly.,2026-11-11
+R0024,51,West,Aster,3,333,Yes,Performance slows down after a few weeks.,2026-10-05
+R0025,55,South,Nova,3,87,Yes,Battery lasts all day and feels reliable.,2026-11-15
+R0026,22,North,Orion,1,152,Maybe,Price feels too high for what is offered.,2026-10-16
+R0027,31,South,Luma,3,328,No,Performance slows down after a few weeks.,2026-11-21
+R0028,24,North,Luma,4,442,No,"Great value for the price, easy to recommend.",2026-10-27
+R0029,61,North,Aster,4,492,Maybe,Battery lasts all day and feels reliable.,2026-10-22
+R0030,30,South,Luma,1,223,No,Price feels too high for what is offered.,2026-10-12
+R0031,33,North,Luma,3,643,Yes,Performance slows down after a few weeks.,2026-10-04
+R0032,23,South,Nova,5,496,No,Battery lasts all day and feels reliable.,2026-10-31
+R0033,21,South,Luma,2,82,No,Performance slows down after a few weeks.,2026-10-17
+R0034,45,West,Nova,4,274,No,The design is clean and performance is smooth.,2026-10-14
+R0035,65,East,Aster,1,131,Maybe,Battery drains too quickly during the day.,2026-10-31
+R0036,21,North,Nova,5,150,Maybe,"Great value for the price, easy to recommend.",2026-10-05
+R0037,54,South,Aster,2,15,No,Great great great great great.,2026-11-12
+R0038,34,South,Orion,5,324,No,The design is clean and performance is smooth.,2026-10-26
+R0039,47,East,Aster,2,89,No,Customer support was difficult to reach.,2026-11-09
+R0040,22,South,Orion,5,215,No,Battery lasts all day and feels reliable.,2026-10-05
+R0041,36,South,Luma,2,636,Maybe,Customer support was difficult to reach.,2026-10-20
+R0042,60,East,Aster,5,217,No,Battery lasts all day and feels reliable.,2026-10-08
+R0043,35,East,Nova,1,814,No,Price feels too high for what is offered.,2026-10-14
+R0044,34,North,Aster,3,729,No,Performance slows down after a few weeks.,2026-11-23
+R0045,18,East,Nova,3,732,No,Battery lasts all day and feels reliable.,2026-10-11
+R0046,53,North,Aster,4,157,Maybe,Support resolved my issue quickly.,2026-10-10
+R0047,41,South,Luma,5,210,Yes,Battery lasts all day and feels reliable.,2026-10-20
+R0048,40,South,Nova,3,762,Yes,Battery lasts all day and feels reliable.,2026-10-23
+R0049,57,South,Nova,5,246,Yes,Support resolved my issue quickly.,2026-10-27
+R0050,65,East,Luma,1,765,Maybe,Price feels too high for what is offered.,2026-11-21
+R0051,28,North,Luma,2,119,No,Customer support was difficult to reach.,2026-10-15
+R0052,40,East,Nova,2,308,Yes,Performance slows down after a few weeks.,2026-11-12
+R0053,35,North,Orion,2,32,Maybe,Excellent excellent excellent.,2026-11-02
+R0054,19,North,Orion,4,262,Maybe,The design is clean and performance is smooth.,2026-10-17
+R0055,56,West,Orion,1,826,No,Battery drains too quickly during the day.,2026-10-28
+R0056,42,South,Orion,5,125,Maybe,Battery lasts all day and feels reliable.,2026-10-28
+R0057,41,West,Aster,1,760,No,Price feels too high for what is offered.,2026-11-09
+R0058,64,East,Orion,3,762,No,"Great value for the price, easy to recommend.",2026-10-21
+R0059,53,South,Nova,4,510,Maybe,The design is clean and performance is smooth.,2026-10-25
+R0060,43,North,Orion,2,373,Yes,Customer support was difficult to reach.,2026-10-28
+R0061,47,West,Luma,5,771,Yes,The design is clean and performance is smooth.,2026-11-02
+R0062,60,North,Orion,4,607,Maybe,"Great value for the price, easy to recommend.",2026-11-10
+R0063,23,South,Orion,5,310,Yes,The design is clean and performance is smooth.,2026-10-10
+R0064,33,West,Aster,1,546,No,Battery drains too quickly during the day.,2026-11-10
+R0065,63,West,Luma,5,489,Yes,"Great value for the price, easy to recommend.",2026-10-10
+R0066,67,West,Nova,1,260,Maybe,Battery drains too quickly during the day.,2026-11-03
+R0067,53,South,Aster,4,547,Yes,Battery lasts all day and feels reliable.,2026-11-21
+R0068,66,West,Luma,4,641,No,The design is clean and performance is smooth.,2026-10-11
+R0069,34,South,Orion,4,864,Maybe,Support resolved my issue quickly.,2026-11-01
+R0070,46,North,Orion,2,320,No,Customer support was difficult to reach.,2026-10-22
+R0071,26,South,Nova,3,472,Maybe,"Great value for the price, easy to recommend.",2026-10-10
+R0072,44,West,Orion,2,635,No,Battery drains too quickly during the day.,2026-10-27
+R0073,44,West,Aster,1,863,Maybe,Price feels too high for what is offered.,2026-10-25
+R0074,37,West,Luma,4,44,Maybe,Excellent excellent excellent.,2026-11-17
+R0075,49,South,Orion,5,526,No,"Great value for the price, easy to recommend.",2026-10-02
+R0076,60,West,Nova,4,558,Yes,The design is clean and performance is smooth.,2026-11-09
+R0077,43,North,Aster,5,738,No,Battery lasts all day and feels reliable.,2026-10-09
+R0078,21,East,Luma,4,415,Yes,"Great value for the price, easy to recommend.",2026-10-30
+R0079,66,West,Orion,3,850,No,Price feels too high for what is offered.,2026-10-17
+R0080,19,North,Orion,1,309,Maybe,Performance slows down after a few weeks.,2026-10-05
+R0081,33,South,Aster,1,716,Yes,Battery drains too quickly during the day.,2026-10-16
+R0082,60,North,Nova,2,556,Maybe,Performance slows down after a few weeks.,2026-10-17
+R0083,56,North,Nova,3,398,Yes,The design is clean and performance is smooth.,2026-11-07
+R0084,54,West,Luma,1,812,Yes,Customer support was difficult to reach.,2026-10-05
+R0085,24,East,Aster,5,895,Maybe,"Great value for the price, easy to recommend.",2026-11-20
+R0086,52,West,Orion,1,150,Maybe,Customer support was difficult to reach.,2026-11-11
+R0087,44,West,Aster,3,523,No,Battery lasts all day and feels reliable.,2026-11-10
+R0088,45,South,Orion,4,710,Maybe,"Great value for the price, easy to recommend.",2026-11-19
+R0089,45,East,Orion,4,331,Yes,Support resolved my issue quickly.,2026-10-18
+R0090,66,West,Luma,4,424,Yes,"Great value for the price, easy to recommend.",2026-11-01
+R0091,49,South,Orion,3,896,No,The design is clean and performance is smooth.,2026-10-22
+R0092,53,North,Nova,3,167,Yes,Battery drains too quickly during the day.,2026-11-16
+R0093,53,South,Luma,4,741,Maybe,Support resolved my issue quickly.,2026-11-01
+R0094,23,East,Nova,4,494,Maybe,Battery lasts all day and feels reliable.,2026-10-16
+R0095,48,East,Luma,3,843,Maybe,Price feels too high for what is offered.,2026-10-22
+R0096,35,East,Orion,3,316,Yes,Performance slows down after a few weeks.,2026-11-16
+R0097,25,South,Nova,2,301,Maybe,Customer support was difficult to reach.,2026-10-31
+R0098,24,South,Orion,3,312,No,Battery drains too quickly during the day.,2026-10-12
+R0099,63,South,Orion,3,126,Yes,Battery lasts all day and feels reliable.,2026-11-05
+R0100,58,West,Aster,3,92,Maybe,The design is clean and performance is smooth.,2026-10-19
+R0101,46,East,Nova,4,132,No,Support resolved my issue quickly.,2026-11-25
+R0102,70,North,Luma,4,583,Yes,Battery lasts all day and feels reliable.,2026-11-06
+R0103,27,East,Aster,1,334,Yes,Price feels too high for what is offered.,2026-11-05
+R0104,67,West,Luma,4,533,No,"Great value for the price, easy to recommend.",2026-11-25
+R0105,37,North,Aster,5,861,Yes,Support resolved my issue quickly.,2026-11-10
+R0106,23,South,Nova,2,21,Maybe,Very fast response.,2026-10-05
+R0107,44,West,Luma,2,378,Yes,Battery drains too quickly during the day.,2026-10-15
+R0108,62,West,Aster,3,783,Yes,Battery drains too quickly during the day.,2026-10-17
+R0109,45,North,Nova,5,743,Yes,"Great value for the price, easy to recommend.",2026-10-18
+R0110,21,South,Orion,2,689,Maybe,Battery drains too quickly during the day.,2026-11-22
+R0111,25,West,Orion,5,35,No,Excellent excellent excellent.,2026-11-02
+R0112,46,North,Aster,5,522,Maybe,Support resolved my issue quickly.,2026-10-21
+R0113,19,North,Nova,5,770,Maybe,The design is clean and performance is smooth.,2026-11-07
+R0114,54,North,Nova,1,561,Maybe,Customer support was difficult to reach.,2026-11-11
+R0115,29,West,Luma,4,173,No,The design is clean and performance is smooth.,2026-10-23
+R0116,38,North,Nova,4,417,No,The design is clean and performance is smooth.,2026-11-14
+R0117,60,West,Aster,4,545,Yes,The design is clean and performance is smooth.,2026-10-21
+R0118,25,West,Aster,3,753,Maybe,Price feels too high for what is offered.,2026-10-30
+R0119,30,East,Luma,4,720,No,Battery lasts all day and feels reliable.,2026-11-18
+R0120,35,South,Orion,1,528,Maybe,Price feels too high for what is offered.,2026-11-01
+R0121,58,South,Nova,1,398,Maybe,Battery drains too quickly during the day.,2026-10-01
+R0122,23,South,Aster,5,552,Yes,Support resolved my issue quickly.,2026-11-11
+R0123,63,East,Orion,2,505,No,Performance slows down after a few weeks.,2026-10-31
+R0124,53,South,Luma,2,275,Maybe,Performance slows down after a few weeks.,2026-11-02
+R0125,35,West,Orion,2,886,Maybe,Battery drains too quickly during the day.,2026-10-18
+R0126,64,East,Luma,1,232,No,Customer support was difficult to reach.,2026-11-04
+R0127,39,West,Luma,4,409,Yes,The design is clean and performance is smooth.,2026-11-14
+R0128,32,West,Aster,2,405,Maybe,Performance slows down after a few weeks.,2026-10-31
+R0129,60,South,Luma,4,117,Yes,Support resolved my issue quickly.,2026-11-02
+R0130,24,West,Aster,5,618,No,The design is clean and performance is smooth.,2026-10-01
+R0131,59,South,Aster,2,560,No,Performance slows down after a few weeks.,2026-10-22
+R0132,59,North,Orion,5,770,Maybe,Support resolved my issue quickly.,2026-10-25
+R0133,52,North,Aster,3,320,Maybe,Performance slows down after a few weeks.,2026-11-13
+R0134,65,North,Luma,3,180,Maybe,Support resolved my issue quickly.,2026-11-15
+R0135,28,East,Aster,1,127,No,Performance slows down after a few weeks.,2026-11-20
+R0136,40,East,Luma,1,229,Yes,Customer support was difficult to reach.,2026-11-03
+R0137,28,South,Aster,4,704,No,"Great value for the price, easy to recommend.",2026-11-09
+R0138,55,South,Nova,2,552,Maybe,Performance slows down after a few weeks.,2026-10-17
+R0139,60,North,Luma,4,374,Maybe,The design is clean and performance is smooth.,2026-11-04
+R0140,46,East,Orion,2,734,No,Battery drains too quickly during the day.,2026-11-14
+R0141,37,South,Luma,3,574,Yes,Performance slows down after a few weeks.,2026-10-16
+R0142,54,East,Orion,4,102,Maybe,The design is clean and performance is smooth.,2026-10-26
+R0143,54,North,Luma,3,373,Yes,Battery lasts all day and feels reliable.,2026-11-08
+R0144,58,South,Orion,3,774,Maybe,Support resolved my issue quickly.,2026-11-19
+R0145,58,North,Orion,2,887,No,Battery drains too quickly during the day.,2026-10-03
+R0146,64,South,Aster,5,382,No,The design is clean and performance is smooth.,2026-11-17
+R0147,30,South,Orion,4,623,Maybe,"Great value for the price, easy to recommend.",2026-10-18
+R0148,69,East,Orion,2,17,No,Excellent excellent excellent.,2026-10-05
+R0149,61,West,Orion,2,172,No,Price feels too high for what is offered.,2026-10-01
+R0150,47,East,Orion,3,678,No,"Great value for the price, easy to recommend.",2026-11-22
+R0151,61,South,Luma,3,105,Maybe,"Great value for the price, easy to recommend.",2026-11-05
+R0152,59,North,Luma,3,797,No,Support resolved my issue quickly.,2026-11-11
+R0153,26,North,Aster,4,391,No,Battery lasts all day and feels reliable.,2026-10-08
+R0154,52,South,Luma,1,544,No,Price feels too high for what is offered.,2026-11-12
+R0155,55,South,Luma,5,750,Yes,Support resolved my issue quickly.,2026-11-23
+R0156,35,North,Orion,4,302,No,Support resolved my issue quickly.,2026-10-29
+R0157,24,East,Orion,2,142,No,Customer support was difficult to reach.,2026-10-18
+R0158,70,West,Aster,2,758,Yes,Battery drains too quickly during the day.,2026-11-11
+R0159,68,East,Nova,5,18,Maybe,Great great great great great.,2026-10-14
+R0160,55,South,Nova,1,416,Yes,Price feels too high for what is offered.,2026-11-20
+R0161,35,South,Nova,5,633,No,Battery lasts all day and feels reliable.,2026-11-21
+R0162,60,North,Nova,2,95,No,Battery drains too quickly during the day.,2026-11-20
+R0163,19,South,Orion,2,133,Yes,Customer support was difficult to reach.,2026-11-17
+R0164,65,North,Luma,4,539,No,Battery lasts all day and feels reliable.,2026-11-02
+R0165,46,South,Aster,5,824,Maybe,Battery lasts all day and feels reliable.,2026-11-03
+R0166,59,North,Aster,3,570,No,Performance slows down after a few weeks.,2026-10-28
+R0167,63,West,Aster,1,162,No,Performance slows down after a few weeks.,2026-11-08
+R0168,26,East,Orion,2,470,Maybe,Battery drains too quickly during the day.,2026-11-03
+R0169,50,West,Aster,3,892,Maybe,Performance slows down after a few weeks.,2026-10-08
+R0170,45,West,Nova,5,503,No,"Great value for the price, easy to recommend.",2026-11-22
+R0171,44,North,Orion,4,517,No,Support resolved my issue quickly.,2026-11-12
+R0172,27,West,Aster,3,173,Yes,Price feels too high for what is offered.,2026-10-06
+R0173,65,East,Nova,4,649,Yes,Battery lasts all day and feels reliable.,2026-11-07
+R0174,60,North,Luma,5,442,Maybe,The design is clean and performance is smooth.,2026-11-18
+R0175,36,East,Orion,4,186,Maybe,Battery lasts all day and feels reliable.,2026-11-02
+R0176,60,West,Nova,2,190,No,Price feels too high for what is offered.,2026-11-24
+R0177,25,East,Nova,5,519,Maybe,The design is clean and performance is smooth.,2026-11-19
+R0178,56,East,Aster,5,264,No,Battery lasts all day and feels reliable.,2026-11-14
+R0179,40,North,Nova,3,226,Maybe,Price feels too high for what is offered.,2026-11-12
+R0180,27,North,Aster,4,844,Maybe,Battery lasts all day and feels reliable.,2026-10-14
+R0181,47,East,Nova,4,458,No,Support resolved my issue quickly.,2026-11-16
+R0182,21,South,Nova,3,852,Maybe,"Great value for the price, easy to recommend.",2026-10-04
+R0183,46,West,Luma,1,701,No,Customer support was difficult to reach.,2026-10-27
+R0184,66,North,Orion,3,520,Yes,Support resolved my issue quickly.,2026-10-19
+R0185,60,East,Aster,5,24,No,Very fast response.,2026-11-08
+R0186,31,East,Nova,1,865,Yes,Battery drains too quickly during the day.,2026-11-18
+R0187,38,North,Aster,3,589,Maybe,Battery drains too quickly during the day.,2026-10-28
+R0188,42,South,Orion,2,153,No,Price feels too high for what is offered.,2026-11-25
+R0189,19,West,Aster,1,400,Maybe,Performance slows down after a few weeks.,2026-10-28
+R0190,63,West,Orion,5,197,No,Support resolved my issue quickly.,2026-10-02
+R0191,69,West,Orion,3,170,No,The design is clean and performance is smooth.,2026-11-24
+R0192,45,West,Aster,1,485,No,Price feels too high for what is offered.,2026-11-17
+R0193,39,South,Aster,3,602,Maybe,Support resolved my issue quickly.,2026-10-08
+R0194,67,East,Orion,5,824,Maybe,"Great value for the price, easy to recommend.",2026-11-22
+R0195,24,South,Orion,2,282,Yes,Price feels too high for what is offered.,2026-11-08
+R0196,29,West,Luma,2,852,Maybe,Battery drains too quickly during the day.,2026-11-18
+R0197,61,East,Orion,5,234,No,Support resolved my issue quickly.,2026-10-05
+R0198,58,East,Orion,4,685,Yes,Support resolved my issue quickly.,2026-10-23
+R0199,37,West,Luma,5,118,Yes,Battery lasts all day and feels reliable.,2026-10-24
+R0200,59,North,Luma,3,553,Maybe,"Great value for the price, easy to recommend.",2026-11-05
+R0201,69,South,Orion,1,699,No,Performance slows down after a few weeks.,2026-11-02
+R0202,46,North,Orion,2,811,Yes,Battery drains too quickly during the day.,2026-11-02
+R0203,33,West,Luma,2,616,Maybe,Battery drains too quickly during the day.,2026-11-09
+R0204,41,East,Luma,2,498,No,Customer support was difficult to reach.,2026-11-13
+R0205,68,East,Aster,5,417,Yes,Battery lasts all day and feels reliable.,2026-11-05
+R0206,34,South,Orion,4,163,Maybe,The design is clean and performance is smooth.,2026-11-12
+R0207,37,West,Nova,2,689,Maybe,Customer support was difficult to reach.,2026-10-06
+R0208,59,East,Nova,3,766,Maybe,Customer support was difficult to reach.,2026-11-23
+R0209,59,West,Orion,5,98,No,Battery lasts all day and feels reliable.,2026-10-20
+R0210,39,West,Nova,2,311,Yes,Price feels too high for what is offered.,2026-10-10
+R0211,68,North,Aster,1,757,No,Customer support was difficult to reach.,2026-11-19
+R0212,42,South,Nova,5,21,Maybe,Very fast response.,2026-11-19
+R0213,64,West,Aster,5,500,No,"Great value for the price, easy to recommend.",2026-11-13
+R0214,57,East,Luma,2,319,Maybe,Performance slows down after a few weeks.,2026-10-16
+R0215,30,East,Luma,3,552,No,Performance slows down after a few weeks.,2026-11-19
+R0216,28,South,Nova,4,336,Yes,Support resolved my issue quickly.,2026-11-11
+R0217,53,North,Aster,4,371,Yes,The design is clean and performance is smooth.,2026-11-18
+R0218,46,South,Luma,2,173,Yes,Customer support was difficult to reach.,2026-11-22
+R0219,19,West,Aster,4,485,Maybe,The design is clean and performance is smooth.,2026-10-24
+R0220,23,East,Nova,2,108,No,Performance slows down after a few weeks.,2026-10-07
+R0221,26,North,Orion,3,563,Maybe,The design is clean and performance is smooth.,2026-11-23
+R0222,57,North,Aster,2,11,No,Excellent excellent excellent.,2026-10-14
+R0223,25,East,Nova,2,388,Yes,Performance slows down after a few weeks.,2026-10-04
+R0224,58,West,Aster,2,193,No,Performance slows down after a few weeks.,2026-11-08
+R0225,58,South,Nova,5,378,No,Battery lasts all day and feels reliable.,2026-10-01
+R0226,33,West,Nova,5,760,Maybe,The design is clean and performance is smooth.,2026-10-06
+R0227,22,North,Luma,5,561,Yes,The design is clean and performance is smooth.,2026-11-10
+R0228,34,North,Orion,4,887,Yes,The design is clean and performance is smooth.,2026-10-23
+R0229,67,East,Nova,2,125,No,Battery drains too quickly during the day.,2026-11-04
+R0230,67,West,Luma,3,726,Yes,The design is clean and performance is smooth.,2026-11-21
+R0231,63,West,Aster,2,380,Yes,Battery drains too quickly during the day.,2026-10-03
+R0232,38,East,Luma,2,636,No,Battery drains too quickly during the day.,2026-10-17
+R0233,36,East,Aster,1,751,No,Price feels too high for what is offered.,2026-10-18
+R0234,45,West,Luma,1,475,No,Customer support was difficult to reach.,2026-10-12
+R0235,41,East,Aster,4,824,No,Support resolved my issue quickly.,2026-10-06
+R0236,52,East,Orion,4,185,Yes,"Great value for the price, easy to recommend.",2026-10-21
+R0237,46,West,Nova,3,786,No,Battery drains too quickly during the day.,2026-10-23
+R0238,64,East,Luma,4,361,Maybe,Battery lasts all day and feels reliable.,2026-11-20
+R0239,60,West,Orion,1,605,Maybe,Battery drains too quickly during the day.,2026-11-13
+R0240,27,West,Aster,2,209,Yes,Battery drains too quickly during the day.,2026-10-16
+R0241,42,North,Nova,3,775,No,Price feels too high for what is offered.,2026-10-24
+R0242,66,North,Nova,3,622,No,Performance slows down after a few weeks.,2026-10-26
+R0243,33,North,Aster,3,833,Yes,Battery drains too quickly during the day.,2026-11-01
+R0244,53,North,Orion,5,873,No,Support resolved my issue quickly.,2026-11-15
+R0245,57,East,Luma,4,284,Yes,"Great value for the price, easy to recommend.",2026-10-09
+R0246,29,West,Aster,1,778,No,Performance slows down after a few weeks.,2026-11-12
+R0247,53,East,Orion,3,241,Maybe,"Great value for the price, easy to recommend.",2026-11-15
+R0248,50,South,Aster,2,285,Yes,Customer support was difficult to reach.,2026-10-16
+R0249,41,East,Luma,4,644,Yes,Battery lasts all day and feels reliable.,2026-11-09
+R0250,37,West,Luma,1,618,No,Battery drains too quickly during the day.,2026-11-19
+R0251,26,East,Aster,4,540,No,Battery lasts all day and feels reliable.,2026-11-13
+R0252,26,South,Nova,5,523,Maybe,The design is clean and performance is smooth.,2026-11-25
+R0253,51,South,Orion,1,248,Yes,Battery drains too quickly during the day.,2026-10-21
+R0254,51,East,Aster,2,336,Yes,Customer support was difficult to reach.,2026-11-10
+R0255,26,East,Aster,5,594,Maybe,The design is clean and performance is smooth.,2026-10-11
+R0256,28,East,Aster,5,109,Yes,"Great value for the price, easy to recommend.",2026-10-03
+R0257,59,South,Luma,5,712,Maybe,The design is clean and performance is smooth.,2026-10-02
+R0258,59,East,Luma,4,330,Maybe,The design is clean and performance is smooth.,2026-10-26
+R0259,62,North,Nova,3,38,No,Great great great great great.,2026-10-31
+R0260,39,South,Orion,4,815,No,"Great value for the price, easy to recommend.",2026-11-16
+R0261,26,East,Aster,3,406,Yes,Customer support was difficult to reach.,2026-10-30
+R0262,46,South,Nova,1,179,Yes,Customer support was difficult to reach.,2026-10-19
+R0263,33,South,Orion,4,671,Maybe,Support resolved my issue quickly.,2026-10-21
+R0264,49,West,Luma,2,395,No,Price feels too high for what is offered.,2026-10-02
+R0265,47,South,Nova,1,32,Yes,Very fast response.,2026-10-04
+R0266,56,West,Orion,3,629,Yes,Performance slows down after a few weeks.,2026-11-24
+R0267,26,East,Orion,1,862,No,Performance slows down after a few weeks.,2026-10-24
+R0268,21,South,Orion,1,646,No,Performance slows down after a few weeks.,2026-10-05
+R0269,66,East,Aster,4,211,Yes,Support resolved my issue quickly.,2026-10-26
+R0270,53,East,Nova,3,283,Maybe,Price feels too high for what is offered.,2026-11-02
+R0271,20,North,Nova,4,810,No,Battery lasts all day and feels reliable.,2026-11-21
+R0272,27,South,Orion,4,707,No,Support resolved my issue quickly.,2026-10-11
+R0273,55,East,Luma,4,805,Maybe,The design is clean and performance is smooth.,2026-10-20
+R0274,41,East,Aster,4,506,Maybe,Battery lasts all day and feels reliable.,2026-10-20
+R0275,34,South,Aster,1,677,No,Performance slows down after a few weeks.,2026-10-11
+R0276,27,South,Aster,5,666,Maybe,Support resolved my issue quickly.,2026-10-08
+R0277,46,East,Luma,2,235,No,Battery drains too quickly during the day.,2026-11-14
+R0278,50,West,Aster,2,802,Yes,Performance slows down after a few weeks.,2026-11-03
+R0279,60,West,Luma,2,401,Yes,Customer support was difficult to reach.,2026-10-30
+R0280,52,East,Orion,5,704,No,The design is clean and performance is smooth.,2026-10-13
+R0281,53,East,Nova,2,384,No,Customer support was difficult to reach.,2026-11-15
+R0282,38,West,Orion,2,653,Maybe,Performance slows down after a few weeks.,2026-10-18
+R0283,54,West,Luma,3,433,Yes,"Great value for the price, easy to recommend.",2026-10-19
+R0284,63,North,Orion,1,532,Maybe,Customer support was difficult to reach.,2026-10-17
+R0285,30,East,Orion,4,220,Yes,"Great value for the price, easy to recommend.",2026-11-09
+R0286,33,North,Nova,5,733,Yes,"Great value for the price, easy to recommend.",2026-10-04
+R0287,39,West,Aster,1,777,Yes,Performance slows down after a few weeks.,2026-10-01
+R0288,44,West,Luma,5,746,Yes,"Great value for the price, easy to recommend.",2026-11-18
+R0289,36,North,Aster,3,747,Maybe,Price feels too high for what is offered.,2026-10-15
+R0290,29,West,Nova,5,117,No,Battery lasts all day and feels reliable.,2026-11-20
+R0291,65,East,Aster,4,89,No,"Great value for the price, easy to recommend.",2026-11-06
+R0292,39,East,Luma,5,736,Maybe,Battery lasts all day and feels reliable.,2026-11-03
+R0293,50,West,Orion,4,277,Yes,"Great value for the price, easy to recommend.",2026-10-22
+R0294,59,East,Nova,2,94,Maybe,Performance slows down after a few weeks.,2026-10-22
+R0295,29,West,Luma,3,607,No,Support resolved my issue quickly.,2026-10-06
+R0296,26,West,Orion,4,25,Yes,Great great great great great.,2026-10-17
+R0297,46,East,Orion,4,389,Maybe,"Great value for the price, easy to recommend.",2026-11-16
+R0298,34,East,Nova,5,143,Maybe,Battery lasts all day and feels reliable.,2026-10-08
+R0299,28,West,Orion,4,786,Yes,The design is clean and performance is smooth.,2026-11-10
+R0300,57,South,Nova,3,216,No,Price feels too high for what is offered.,2026-10-10
+R0301,44,West,Nova,4,860,Yes,The design is clean and performance is smooth.,2026-11-13
+R0302,51,West,Orion,5,159,Maybe,Battery lasts all day and feels reliable.,2026-10-08
+R0303,54,South,Nova,1,415,Maybe,Price feels too high for what is offered.,2026-10-29
+R0304,63,West,Aster,1,602,No,Price feels too high for what is offered.,2026-11-21
+R0305,26,West,Luma,1,657,Yes,Performance slows down after a few weeks.,2026-11-05
+R0306,64,North,Luma,4,340,Yes,The design is clean and performance is smooth.,2026-11-17
+R0307,20,West,Orion,2,797,Yes,Battery drains too quickly during the day.,2026-11-04
+R0308,48,North,Orion,1,498,Yes,Battery drains too quickly during the day.,2026-11-19
+R0309,41,West,Luma,2,466,No,Performance slows down after a few weeks.,2026-10-06
+R0310,59,East,Aster,5,262,Maybe,"Great value for the price, easy to recommend.",2026-10-26
+R0311,64,South,Aster,5,854,Yes,"Great value for the price, easy to recommend.",2026-10-20
+R0312,52,West,Nova,4,333,No,Support resolved my issue quickly.,2026-10-23
+R0313,30,North,Aster,2,756,No,Customer support was difficult to reach.,2026-11-09
+R0314,31,North,Aster,1,688,Yes,Price feels too high for what is offered.,2026-10-29
+R0315,33,North,Luma,5,529,Yes,Battery lasts all day and feels reliable.,2026-11-04
+R0316,26,East,Nova,2,829,Maybe,Battery drains too quickly during the day.,2026-10-21
+R0317,33,East,Nova,5,756,Maybe,The design is clean and performance is smooth.,2026-10-15
+R0318,21,South,Luma,4,45,No,Excellent excellent excellent.,2026-10-04
+R0319,68,East,Luma,3,498,Yes,Customer support was difficult to reach.,2026-10-20
+R0320,66,West,Nova,4,310,No,"Great value for the price, easy to recommend.",2026-11-24
+R0321,21,West,Luma,2,650,Maybe,Performance slows down after a few weeks.,2026-10-09
+R0322,34,South,Orion,4,742,Yes,"Great value for the price, easy to recommend.",2026-10-29
+R0323,52,South,Aster,3,354,No,"Great value for the price, easy to recommend.",2026-11-13
+R0324,22,South,Nova,5,570,Yes,Battery lasts all day and feels reliable.,2026-11-25
+R0325,18,South,Nova,3,839,Yes,Battery drains too quickly during the day.,2026-11-17
+R0326,62,South,Luma,4,325,Maybe,"Great value for the price, easy to recommend.",2026-10-21
+R0327,47,East,Orion,3,347,No,Customer support was difficult to reach.,2026-11-02
+R0328,24,West,Orion,4,288,No,Support resolved my issue quickly.,2026-10-21
+R0329,54,South,Nova,4,96,No,Battery lasts all day and feels reliable.,2026-11-05
+R0330,36,South,Nova,5,417,Yes,Support resolved my issue quickly.,2026-10-25
+R0331,49,East,Orion,5,861,No,"Great value for the price, easy to recommend.",2026-11-16
+R0332,28,East,Nova,4,223,Maybe,Support resolved my issue quickly.,2026-11-04
+R0333,59,North,Aster,4,14,Maybe,Very fast response.,2026-10-04
+R0334,26,South,Aster,1,804,Yes,Performance slows down after a few weeks.,2026-10-01
+R0335,41,North,Luma,2,755,No,Performance slows down after a few weeks.,2026-10-02
+R0336,18,North,Orion,1,628,No,Performance slows down after a few weeks.,2026-10-02
+R0337,69,South,Aster,5,178,Maybe,Support resolved my issue quickly.,2026-10-10
+R0338,57,East,Orion,2,353,No,Price feels too high for what is offered.,2026-10-06
+R0339,47,South,Nova,3,387,Maybe,Customer support was difficult to reach.,2026-11-22
+R0340,23,West,Luma,1,466,Maybe,Battery drains too quickly during the day.,2026-10-31
+R0341,62,South,Aster,1,591,No,Battery drains too quickly during the day.,2026-11-11
+R0342,51,North,Nova,3,296,Maybe,"Great value for the price, easy to recommend.",2026-11-06
+R0343,20,North,Orion,4,636,Maybe,The design is clean and performance is smooth.,2026-11-12
+R0344,38,North,Nova,1,681,Yes,Price feels too high for what is offered.,2026-11-18
+R0345,37,South,Nova,4,660,No,Battery lasts all day and feels reliable.,2026-11-13
+R0346,42,South,Aster,5,592,Maybe,The design is clean and performance is smooth.,2026-10-23
+R0347,45,South,Aster,1,428,Maybe,Battery drains too quickly during the day.,2026-11-19
+R0348,67,East,Aster,5,729,No,Support resolved my issue quickly.,2026-11-20
+R0349,32,East,Luma,4,522,Yes,Support resolved my issue quickly.,2026-11-13
+R0350,23,East,Nova,5,810,Yes,Support resolved my issue quickly.,2026-10-06
+R0351,42,South,Luma,3,404,No,The design is clean and performance is smooth.,2026-10-07
+R0352,37,West,Orion,1,859,No,Battery drains too quickly during the day.,2026-10-07
+R0353,29,West,Luma,2,650,Maybe,Battery drains too quickly during the day.,2026-11-02
+R0354,19,North,Orion,4,647,Yes,Battery lasts all day and feels reliable.,2026-11-08
+R0355,42,North,Orion,5,503,No,The design is clean and performance is smooth.,2026-11-19
+R0356,54,South,Luma,1,253,Yes,Price feels too high for what is offered.,2026-10-18
+R0357,49,South,Aster,3,251,No,Battery drains too quickly during the day.,2026-10-18
+R0358,48,North,Orion,4,337,Yes,The design is clean and performance is smooth.,2026-11-16
+R0359,47,North,Nova,4,391,Yes,"Great value for the price, easy to recommend.",2026-10-26
+R0360,69,East,Luma,3,422,No,Customer support was difficult to reach.,2026-11-22
+R0361,37,East,Nova,5,570,No,"Great value for the price, easy to recommend.",2026-10-12
+R0362,36,West,Nova,4,413,No,The design is clean and performance is smooth.,2026-10-18
+R0363,25,South,Nova,4,778,Maybe,The design is clean and performance is smooth.,2026-10-02
+R0364,46,East,Aster,4,894,No,"Great value for the price, easy to recommend.",2026-11-13
+R0365,58,East,Nova,4,338,Maybe,"Great value for the price, easy to recommend.",2026-10-10
+R0366,22,West,Luma,4,676,No,Support resolved my issue quickly.,2026-11-04
+R0367,52,North,Orion,5,798,Maybe,Support resolved my issue quickly.,2026-11-08
+R0368,67,South,Orion,1,250,Maybe,Battery drains too quickly during the day.,2026-11-09
+R0369,66,East,Luma,1,188,Yes,Performance slows down after a few weeks.,2026-10-07
+R0370,65,South,Luma,3,33,No,Very fast response.,2026-10-30
+R0371,19,West,Aster,5,28,No,Excellent excellent excellent.,2026-10-06
+R0372,40,East,Orion,1,546,Yes,Price feels too high for what is offered.,2026-11-03
+R0373,48,North,Luma,4,819,Maybe,The design is clean and performance is smooth.,2026-10-29
+R0374,37,North,Aster,3,103,No,"Great value for the price, easy to recommend.",2026-11-11
+R0375,65,South,Nova,1,645,Yes,Price feels too high for what is offered.,2026-10-22
+R0376,47,South,Luma,5,724,Yes,Support resolved my issue quickly.,2026-10-12
+R0377,19,South,Luma,4,686,No,Support resolved my issue quickly.,2026-10-25
+R0378,31,East,Aster,1,671,Yes,Price feels too high for what is offered.,2026-11-21
+R0379,41,East,Nova,5,548,Yes,"Great value for the price, easy to recommend.",2026-10-17
+R0380,56,West,Luma,4,681,Yes,The design is clean and performance is smooth.,2026-10-23
+R0381,57,South,Orion,3,709,Maybe,Performance slows down after a few weeks.,2026-10-06
+R0382,25,South,Orion,2,199,Yes,Customer support was difficult to reach.,2026-10-24
+R0383,44,South,Luma,2,513,Yes,Performance slows down after a few weeks.,2026-11-01
+R0384,53,South,Luma,5,375,Yes,"Great value for the price, easy to recommend.",2026-10-12
+R0385,57,North,Orion,3,89,No,Performance slows down after a few weeks.,2026-10-09
+R0386,53,West,Luma,2,781,No,Performance slows down after a few weeks.,2026-10-27
+R0387,28,North,Aster,4,894,Yes,Support resolved my issue quickly.,2026-10-19
+R0388,32,East,Nova,1,879,No,Customer support was difficult to reach.,2026-11-06
+R0389,54,North,Orion,4,873,Maybe,Battery lasts all day and feels reliable.,2026-11-22
+R0390,66,West,Nova,3,515,Yes,Battery lasts all day and feels reliable.,2026-11-17
+R0391,20,West,Orion,2,436,Yes,Customer support was difficult to reach.,2026-10-29
+R0392,31,East,Luma,1,249,Maybe,Price feels too high for what is offered.,2026-10-09
+R0393,69,North,Orion,2,625,No,Price feels too high for what is offered.,2026-11-08
+R0394,38,East,Orion,5,666,No,"Great value for the price, easy to recommend.",2026-11-24
+R0395,26,West,Aster,5,363,Maybe,Battery lasts all day and feels reliable.,2026-10-09
+R0396,27,East,Nova,2,859,Maybe,Price feels too high for what is offered.,2026-10-26
+R0397,54,East,Luma,4,464,No,"Great value for the price, easy to recommend.",2026-10-05
+R0398,50,East,Orion,1,545,No,Performance slows down after a few weeks.,2026-10-21
+R0399,67,North,Luma,5,730,Maybe,Battery lasts all day and feels reliable.,2026-11-14
+R0400,68,West,Nova,3,519,Yes,"Great value for the price, easy to recommend.",2026-11-01
+R0401,36,East,Nova,3,659,No,Price feels too high for what is offered.,2026-11-20
+R0402,20,North,Luma,3,96,Yes,Battery lasts all day and feels reliable.,2026-11-24
+R0403,47,North,Luma,2,287,Maybe,Performance slows down after a few weeks.,2026-10-09
+R0404,35,North,Orion,3,336,Yes,The design is clean and performance is smooth.,2026-10-24
+R0405,43,East,Nova,2,519,Maybe,Battery drains too quickly during the day.,2026-10-06
+R0406,31,West,Aster,1,215,Maybe,Battery drains too quickly during the day.,2026-10-15
+R0407,18,East,Aster,5,37,Maybe,Great great great great great.,2026-10-09
+R0408,32,West,Aster,4,828,Yes,Battery lasts all day and feels reliable.,2026-10-07
+R0409,37,South,Luma,3,872,Yes,Price feels too high for what is offered.,2026-11-11
+R0410,51,North,Nova,2,530,No,Battery drains too quickly during the day.,2026-11-16
+R0411,44,West,Nova,2,168,Yes,Price feels too high for what is offered.,2026-10-09
+R0412,40,West,Orion,1,890,Yes,Performance slows down after a few weeks.,2026-10-16
+R0413,33,East,Aster,3,754,No,"Great value for the price, easy to recommend.",2026-10-14
+R0414,65,West,Orion,5,741,Yes,"Great value for the price, easy to recommend.",2026-11-20
+R0415,42,North,Nova,2,591,Maybe,Performance slows down after a few weeks.,2026-11-08
+R0416,41,East,Nova,1,476,Maybe,Battery drains too quickly during the day.,2026-10-27
+R0417,66,West,Aster,3,97,Maybe,The design is clean and performance is smooth.,2026-10-05
+R0418,31,North,Aster,1,888,No,Customer support was difficult to reach.,2026-11-02
+R0419,45,West,Aster,3,735,Maybe,Customer support was difficult to reach.,2026-11-04
+R0420,35,North,Orion,5,160,Maybe,"Great value for the price, easy to recommend.",2026-10-14
+R0421,43,North,Orion,2,795,No,Customer support was difficult to reach.,2026-11-16
+R0422,33,North,Luma,2,198,No,Battery drains too quickly during the day.,2026-11-09
+R0423,37,South,Aster,5,92,Maybe,Battery lasts all day and feels reliable.,2026-10-09
+R0424,40,East,Nova,1,33,Yes,Excellent excellent excellent.,2026-11-17
+R0425,67,North,Orion,3,519,No,"Great value for the price, easy to recommend.",2026-11-03
+R0426,63,North,Luma,1,546,Maybe,Customer support was difficult to reach.,2026-10-24
+R0427,54,South,Orion,1,241,No,Performance slows down after a few weeks.,2026-11-19
+R0428,32,North,Aster,1,92,Yes,Battery drains too quickly during the day.,2026-10-03
+R0429,42,South,Nova,4,116,Maybe,The design is clean and performance is smooth.,2026-11-21
+R0430,38,South,Luma,4,817,No,"Great value for the price, easy to recommend.",2026-10-18
+R0431,25,North,Nova,1,308,Maybe,Customer support was difficult to reach.,2026-10-03
+R0432,47,East,Orion,4,415,Yes,Battery lasts all day and feels reliable.,2026-11-05
+R0433,41,South,Orion,4,657,No,Battery lasts all day and feels reliable.,2026-11-17
+R0434,47,East,Luma,5,871,Yes,"Great value for the price, easy to recommend.",2026-11-16
+R0435,27,North,Luma,5,104,Yes,"Great value for the price, easy to recommend.",2026-11-04
+R0436,39,North,Luma,3,835,Maybe,Battery lasts all day and feels reliable.,2026-10-20
+R0437,51,South,Luma,1,583,Yes,Price feels too high for what is offered.,2026-10-10
+R0438,20,South,Luma,3,797,No,"Great value for the price, easy to recommend.",2026-10-30
+R0439,50,South,Luma,1,156,Maybe,Battery drains too quickly during the day.,2026-11-06
+R0440,60,South,Nova,1,378,No,Performance slows down after a few weeks.,2026-11-24
+R0441,62,East,Orion,3,543,No,Customer support was difficult to reach.,2026-10-15
+R0442,26,North,Nova,1,188,Yes,Price feels too high for what is offered.,2026-10-29
+R0443,44,North,Orion,4,868,Yes,The design is clean and performance is smooth.,2026-10-29
+R0444,25,North,Nova,3,29,Maybe,Excellent excellent excellent.,2026-11-14
+R0445,31,East,Nova,5,173,Maybe,Battery lasts all day and feels reliable.,2026-10-16
+R0446,50,North,Orion,3,346,Yes,Customer support was difficult to reach.,2026-10-02
+R0447,53,South,Aster,4,553,Yes,Support resolved my issue quickly.,2026-11-21
+R0448,18,North,Nova,2,213,Yes,Battery drains too quickly during the day.,2026-11-22
+R0449,61,North,Orion,4,156,Yes,The design is clean and performance is smooth.,2026-10-05
+R0450,69,South,Aster,2,419,Yes,Performance slows down after a few weeks.,2026-10-03
+R0451,28,West,Luma,4,588,Yes,Battery lasts all day and feels reliable.,2026-10-25
+R0452,40,South,Nova,4,361,No,"Great value for the price, easy to recommend.",2026-10-29
+R0453,57,South,Orion,2,590,No,Battery drains too quickly during the day.,2026-11-05
+R0454,23,East,Luma,4,220,No,Battery lasts all day and feels reliable.,2026-10-13
+R0455,58,North,Luma,5,880,Maybe,"Great value for the price, easy to recommend.",2026-10-23
+R0456,40,East,Luma,4,356,Yes,Support resolved my issue quickly.,2026-10-02
+R0457,19,East,Aster,3,563,Maybe,Support resolved my issue quickly.,2026-10-23
+R0458,28,North,Nova,5,752,Yes,"Great value for the price, easy to recommend.",2026-10-18
+R0459,66,South,Luma,5,443,Yes,Battery lasts all day and feels reliable.,2026-10-12
+R0460,69,East,Aster,2,800,Maybe,Customer support was difficult to reach.,2026-10-23
+R0461,54,South,Luma,5,635,No,"Great value for the price, easy to recommend.",2026-10-12
+R0462,23,North,Nova,4,696,Yes,Battery lasts all day and feels reliable.,2026-10-02
+R0463,18,East,Nova,5,213,No,Support resolved my issue quickly.,2026-11-15
+R0464,21,North,Nova,2,680,Maybe,Customer support was difficult to reach.,2026-10-10
+R0465,22,East,Luma,1,680,Yes,Customer support was difficult to reach.,2026-10-22
+R0466,26,South,Luma,3,890,Maybe,Price feels too high for what is offered.,2026-11-01
+R0467,63,East,Nova,3,761,Maybe,The design is clean and performance is smooth.,2026-11-22
+R0468,37,East,Nova,2,261,Maybe,Performance slows down after a few weeks.,2026-10-01
+R0469,67,North,Nova,5,696,No,Support resolved my issue quickly.,2026-11-21
+R0470,58,North,Luma,5,224,No,"Great value for the price, easy to recommend.",2026-11-17
+R0471,40,East,Nova,1,731,Yes,Price feels too high for what is offered.,2026-11-22
+R0472,18,East,Nova,3,335,Maybe,Performance slows down after a few weeks.,2026-10-05
+R0473,68,North,Aster,3,129,No,Battery drains too quickly during the day.,2026-10-29
+R0474,44,West,Luma,4,439,Maybe,"Great value for the price, easy to recommend.",2026-10-25
+R0475,68,South,Nova,1,542,Yes,Performance slows down after a few weeks.,2026-11-21
+R0476,19,East,Orion,1,187,Yes,Customer support was difficult to reach.,2026-10-22
+R0477,64,North,Aster,2,31,Maybe,Great great great great great.,2026-11-09
+R0478,45,South,Luma,4,240,Yes,Battery lasts all day and feels reliable.,2026-10-07
+R0479,30,West,Orion,3,756,No,Support resolved my issue quickly.,2026-10-20
+R0480,21,West,Luma,2,237,Yes,Battery drains too quickly during the day.,2026-10-24
+R0481,36,West,Nova,1,16,Yes,Great great great great great.,2026-10-14
+R0482,23,West,Aster,2,395,No,Customer support was difficult to reach.,2026-10-31
+R0483,23,West,Nova,4,459,No,The design is clean and performance is smooth.,2026-10-24
+R0484,20,East,Luma,2,556,No,Performance slows down after a few weeks.,2026-10-15
+R0485,27,North,Aster,3,764,No,Battery lasts all day and feels reliable.,2026-11-21
+R0486,66,South,Aster,5,476,Maybe,Support resolved my issue quickly.,2026-10-27
+R0487,54,South,Luma,5,386,Yes,Support resolved my issue quickly.,2026-10-26
+R0488,25,West,Nova,1,251,Yes,Price feels too high for what is offered.,2026-11-21
+R0489,20,West,Aster,2,779,No,Price feels too high for what is offered.,2026-10-13
+R0490,38,North,Aster,2,477,Maybe,Customer support was difficult to reach.,2026-10-26
+R0491,35,West,Aster,5,885,Maybe,The design is clean and performance is smooth.,2026-11-09
+R0492,25,West,Nova,5,231,Maybe,Support resolved my issue quickly.,2026-11-07
+R0493,24,North,Orion,5,628,No,Battery lasts all day and feels reliable.,2026-10-27
+R0494,59,West,Luma,3,118,Yes,Customer support was difficult to reach.,2026-10-18
+R0495,57,West,Aster,4,485,No,"Great value for the price, easy to recommend.",2026-11-14
+R0496,65,West,Orion,2,461,Yes,Battery drains too quickly during the day.,2026-10-22
+R0497,35,West,Aster,3,313,Yes,Battery drains too quickly during the day.,2026-10-20
+R0498,35,West,Aster,4,272,No,The design is clean and performance is smooth.,2026-10-14
+R0499,66,East,Aster,4,607,Yes,Support resolved my issue quickly.,2026-10-05
+R0500,26,North,Nova,3,277,Yes,Customer support was difficult to reach.,2026-11-23
+R0501,20,West,Aster,1,449,Maybe,Price feels too high for what is offered.,2026-10-13
+R0502,70,West,Luma,3,730,Yes,Price feels too high for what is offered.,2026-11-13
+R0503,41,West,Luma,1,261,No,Price feels too high for what is offered.,2026-11-07
+R0504,40,South,Orion,5,846,Maybe,The design is clean and performance is smooth.,2026-10-06
+R0505,42,North,Nova,3,665,Yes,Battery lasts all day and feels reliable.,2026-11-24
+R0506,61,South,Orion,2,747,No,Price feels too high for what is offered.,2026-11-02
+R0507,48,South,Nova,1,695,Yes,Battery drains too quickly during the day.,2026-10-15
+R0508,63,East,Luma,3,465,No,Battery drains too quickly during the day.,2026-10-30
+R0509,47,East,Luma,3,678,Yes,Support resolved my issue quickly.,2026-10-01
+R0510,53,East,Orion,5,780,Yes,The design is clean and performance is smooth.,2026-10-31
+R0511,35,East,Orion,1,347,Maybe,Customer support was difficult to reach.,2026-11-15
+R0512,27,South,Aster,3,694,No,Support resolved my issue quickly.,2026-11-12
+R0513,64,North,Luma,3,382,No,The design is clean and performance is smooth.,2026-10-27
+R0514,65,North,Nova,4,431,Maybe,Support resolved my issue quickly.,2026-11-15
+R0515,60,East,Orion,2,254,Maybe,Performance slows down after a few weeks.,2026-11-05
+R0516,24,West,Nova,2,838,No,Customer support was difficult to reach.,2026-11-16
+R0517,61,East,Aster,5,307,No,"Great value for the price, easy to recommend.",2026-10-15
+R0518,41,East,Orion,3,39,Yes,Excellent excellent excellent.,2026-10-31
+R0519,48,South,Aster,1,777,No,Battery drains too quickly during the day.,2026-11-03
+R0520,21,South,Nova,3,285,No,Customer support was difficult to reach.,2026-10-27
+R0521,27,East,Nova,5,877,Yes,Support resolved my issue quickly.,2026-11-01
+R0522,38,North,Aster,3,542,No,The design is clean and performance is smooth.,2026-10-14
+R0523,49,North,Nova,2,709,No,Price feels too high for what is offered.,2026-11-10
+R0524,45,West,Luma,4,84,Yes,Support resolved my issue quickly.,2026-11-04
+R0525,18,East,Nova,2,98,Maybe,Customer support was difficult to reach.,2026-10-01
+R0526,62,East,Orion,2,212,Yes,Price feels too high for what is offered.,2026-10-25
+R0527,28,North,Aster,5,385,No,The design is clean and performance is smooth.,2026-10-30
+R0528,45,South,Orion,5,581,No,The design is clean and performance is smooth.,2026-11-18
+R0529,69,West,Aster,2,313,Yes,Price feels too high for what is offered.,2026-11-16
+R0530,19,South,Aster,2,33,Maybe,Very fast response.,2026-11-11
+R0531,58,East,Aster,1,688,Yes,Performance slows down after a few weeks.,2026-11-12
+R0532,21,North,Luma,1,534,No,Battery drains too quickly during the day.,2026-10-08
+R0533,48,South,Nova,5,791,Maybe,The design is clean and performance is smooth.,2026-11-10
+R0534,44,North,Orion,1,717,Maybe,Customer support was difficult to reach.,2026-11-14
+R0535,24,North,Orion,2,196,Yes,Performance slows down after a few weeks.,2026-11-01
+R0536,67,East,Nova,2,446,Maybe,Price feels too high for what is offered.,2026-10-27
+R0537,20,West,Nova,3,784,No,The design is clean and performance is smooth.,2026-10-22
+R0538,18,North,Aster,2,667,Maybe,Battery drains too quickly during the day.,2026-11-01
+R0539,67,North,Aster,2,342,Maybe,Battery drains too quickly during the day.,2026-10-15
+R0540,34,West,Aster,4,182,Yes,The design is clean and performance is smooth.,2026-11-25
+R0541,41,East,Luma,1,836,Yes,Customer support was difficult to reach.,2026-10-07
+R0542,26,South,Orion,1,446,No,Battery drains too quickly during the day.,2026-11-09
+R0543,41,East,Nova,3,196,No,"Great value for the price, easy to recommend.",2026-10-26
+R0544,42,West,Luma,4,744,Yes,The design is clean and performance is smooth.,2026-10-08
+R0545,28,North,Luma,2,684,No,Battery drains too quickly during the day.,2026-11-21
+R0546,29,West,Orion,5,706,Yes,Support resolved my issue quickly.,2026-11-25
+R0547,49,North,Luma,2,531,Yes,Performance slows down after a few weeks.,2026-10-05
+R0548,18,South,Orion,3,611,Maybe,Price feels too high for what is offered.,2026-11-14
+R0549,45,South,Luma,5,434,Maybe,Battery lasts all day and feels reliable.,2026-11-13
+R0550,70,North,Aster,4,738,Yes,"Great value for the price, easy to recommend.",2026-11-02
+R0551,28,North,Luma,4,408,Yes,Support resolved my issue quickly.,2026-10-22
+R0552,50,South,Luma,3,492,Yes,Battery lasts all day and feels reliable.,2026-10-06
+R0553,69,West,Aster,4,590,No,Support resolved my issue quickly.,2026-10-21
+R0554,65,North,Aster,1,493,No,Performance slows down after a few weeks.,2026-10-03
+R0555,68,East,Nova,5,39,No,Great great great great great.,2026-10-24
+R0556,47,East,Luma,1,813,Maybe,Price feels too high for what is offered.,2026-10-24
+R0557,24,South,Aster,4,429,No,Battery lasts all day and feels reliable.,2026-11-23
+R0558,62,North,Aster,3,248,No,Price feels too high for what is offered.,2026-10-09
+R0559,34,South,Nova,4,203,No,Battery lasts all day and feels reliable.,2026-10-14
+R0560,63,East,Aster,4,855,No,"Great value for the price, easy to recommend.",2026-10-03
+R0561,67,West,Luma,5,754,Maybe,Battery lasts all day and feels reliable.,2026-11-02
+R0562,18,North,Luma,2,679,No,Performance slows down after a few weeks.,2026-11-02
+R0563,64,South,Aster,2,476,Maybe,Price feels too high for what is offered.,2026-11-08
+R0564,50,West,Luma,5,703,Maybe,The design is clean and performance is smooth.,2026-11-18
+R0565,43,East,Orion,2,543,Yes,Customer support was difficult to reach.,2026-10-09
+R0566,62,East,Nova,4,285,Yes,The design is clean and performance is smooth.,2026-11-09
+R0567,61,South,Nova,3,595,Maybe,Price feels too high for what is offered.,2026-11-14
+R0568,66,East,Luma,3,676,Maybe,"Great value for the price, easy to recommend.",2026-11-12
+R0569,45,North,Aster,4,105,No,The design is clean and performance is smooth.,2026-10-10
+R0570,30,East,Nova,1,373,Maybe,Battery drains too quickly during the day.,2026-10-17
+R0571,62,East,Nova,2,851,Maybe,Battery drains too quickly during the day.,2026-10-03
+R0572,24,South,Luma,3,323,Maybe,Performance slows down after a few weeks.,2026-11-20
+R0573,42,West,Luma,3,887,Maybe,Battery lasts all day and feels reliable.,2026-10-21
+R0574,18,East,Nova,5,715,No,Battery lasts all day and feels reliable.,2026-11-23
+R0575,66,South,Nova,2,381,No,Customer support was difficult to reach.,2026-10-12
+R0576,29,North,Luma,1,121,No,Price feels too high for what is offered.,2026-10-18
+R0577,26,South,Orion,5,85,No,The design is clean and performance is smooth.,2026-10-30
+R0578,27,East,Aster,2,872,Maybe,Battery drains too quickly during the day.,2026-11-09
+R0579,68,East,Aster,3,882,Maybe,Performance slows down after a few weeks.,2026-10-21
+R0580,29,North,Nova,5,505,Maybe,"Great value for the price, easy to recommend.",2026-11-04
+R0581,40,South,Nova,4,759,No,Battery lasts all day and feels reliable.,2026-10-22
+R0582,31,West,Aster,3,197,Maybe,Battery drains too quickly during the day.,2026-10-23
+R0583,57,South,Aster,4,30,No,Very fast response.,2026-11-20
+R0584,34,East,Aster,1,609,No,Performance slows down after a few weeks.,2026-11-02
+R0585,49,North,Orion,5,747,Yes,Support resolved my issue quickly.,2026-10-21
+R0586,24,South,Aster,5,721,Yes,Battery lasts all day and feels reliable.,2026-10-14
+R0587,24,South,Luma,2,742,Yes,Performance slows down after a few weeks.,2026-11-17
+R0588,47,East,Aster,2,169,Yes,Battery drains too quickly during the day.,2026-10-04
+R0589,53,North,Nova,2,344,No,Customer support was difficult to reach.,2026-10-25
+R0590,45,East,Aster,4,478,Maybe,Support resolved my issue quickly.,2026-10-08
+R0591,59,North,Aster,5,797,Yes,Battery lasts all day and feels reliable.,2026-10-23
+R0592,68,East,Aster,5,28,No,Excellent excellent excellent.,2026-10-25
+R0593,48,South,Nova,4,219,Maybe,Battery lasts all day and feels reliable.,2026-10-26
+R0594,58,South,Orion,5,773,Maybe,The design is clean and performance is smooth.,2026-11-11
+R0595,53,South,Aster,3,122,Yes,Battery lasts all day and feels reliable.,2026-11-06
+R0596,52,North,Orion,5,295,Maybe,Support resolved my issue quickly.,2026-11-17
+R0597,44,South,Nova,3,268,Yes,Support resolved my issue quickly.,2026-11-09
+R0598,25,South,Aster,3,849,Maybe,Support resolved my issue quickly.,2026-10-30
+R0599,36,North,Orion,5,180,Yes,Battery lasts all day and feels reliable.,2026-11-16
+R0600,39,East,Nova,5,767,Maybe,Support resolved my issue quickly.,2026-10-16

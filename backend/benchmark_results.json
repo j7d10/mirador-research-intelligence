@@ -1,0 +1,38 @@
+[
+  {
+    "model":"Rule-Based",
+    "accuracy":0.932,
+    "precision":0.6383,
+    "recall":1.0,
+    "f1":0.7792,
+    "false_positive_rate":0.0773,
+    "true_positives":120,
+    "false_positives":68,
+    "true_negatives":812,
+    "false_negatives":0
+  },
+  {
+    "model":"Isolation Forest",
+    "accuracy":0.866,
+    "precision":0.4417,
+    "recall":0.4417,
+    "f1":0.4417,
+    "false_positive_rate":0.0761,
+    "true_positives":53,
+    "false_positives":67,
+    "true_negatives":813,
+    "false_negatives":67
+  },
+  {
+    "model":"Combined",
+    "accuracy":0.924,
+    "precision":0.6122,
+    "recall":1.0,
+    "f1":0.7595,
+    "false_positive_rate":0.0864,
+    "true_positives":120,
+    "false_positives":76,
+    "true_negatives":804,
+    "false_negatives":0
+  }
+]

@@ -1,0 +1,21 @@
+respondent_id,age,region,brand,satisfaction,completion_seconds,purchase_intent,feedback,risk_score,risk_reasons,sentiment,theme
+R001,22,West,Brand A,5,240,Yes,Excellent product and service,20.0,['Unusual combined response profile'],Positive,Support
+R002,28,North,Brand B,4,180,Yes,Good experience overall,0.0,['No screening signals detected'],Positive,Other
+R003,35,South,Brand A,2,95,No,Delivery was slow,20.0,['Unusual combined response profile'],Negative,Performance
+R004,19,West,Brand C,5,210,Yes,Really liked the quality,20.0,['Unusual combined response profile'],Neutral,Other
+R005,42,East,Brand B,3,160,Maybe,Average experience,20.0,['Unusual combined response profile'],Neutral,Other
+R006,25,North,Brand A,1,45,No,Very disappointing,20.0,['Unusual combined response profile'],Neutral,Other
+R007,31,South,Brand C,4,190,Yes,Helpful customer support,0.0,['No screening signals detected'],Neutral,Support
+R008,23,West,Brand B,2,60,No,Poor packaging,0.0,['No screening signals detected'],Negative,Other
+R009,29,East,Brand A,5,230,Yes,Great value for money,0.0,['No screening signals detected'],Positive,Price
+R010,38,North,Brand C,3,150,Maybe,Nothing special,0.0,['No screening signals detected'],Neutral,Other
+R011,21,South,Brand B,4,170,Yes,Happy with the purchase,0.0,['No screening signals detected'],Neutral,Other
+R012,27,West,Brand A,1,35,No,Bad quality and service,20.0,['Unusual combined response profile'],Negative,Support
+R013,33,East,Brand C,5,260,Yes,Would definitely recommend,20.0,['Unusual combined response profile'],Positive,Other
+R014,24,North,Brand B,2,80,No,Product did not meet expectations,20.0,['Unusual combined response profile'],Neutral,Other
+R015,40,South,Brand A,4,200,Yes,Pretty good experience,0.0,['No screening signals detected'],Positive,Other
+R016,18,West,Brand C,3,140,Maybe,It was fine,20.0,['Unusual combined response profile'],Neutral,Other
+R017,26,East,Brand B,1,50,No,Unhappy with the product,0.0,['No screening signals detected'],Neutral,Other
+R018,30,North,Brand A,5,220,Yes,Fantastic experience,0.0,['No screening signals detected'],Neutral,Other
+R019,36,South,Brand C,4,175,Yes,Good quality,20.0,['Unusual combined response profile'],Positive,Other
+R020,20,West,Brand B,2,70,No,Not satisfied,20.0,['Unusual combined response profile'],Neutral,Other
