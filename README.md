@@ -107,17 +107,6 @@ This starter is configured for a single Git repository with `frontend/` and `bac
 4. Add environment variable `VITE_API_URL` with the Render URL, e.g. `https://your-service.onrender.com` (no trailing slash).
 5. Deploy.
 
-**Before public use:** restrict CORS to your actual frontend origin (instead of wildcard), add storage/auth/rate limits, handle upload limits and validation, and avoid exposing real participant data. Free-tier service behavior can change.
-
-## Portfolio checklist
-
-- [ ] Capture desktop and mobile screenshots
-- [ ] Add short 60–90 sec walkthrough video
-- [ ] Explain Isolation Forest and feature signals
-- [ ] Add a synthetic labelled evaluation set, precision/recall/F1 and false-positive analysis before making performance claims
-- [ ] Add citations/source traceability for generated insights
-- [ ] Add persistent review history (database) if time permits
-
 ## Optional module — LLM synthesis (configure LAST)
 
 The project core runs without a model key. This optional endpoint synthesizes a user question with selected calculated context. It does not have free-form data access or autonomous tool execution.
@@ -127,5 +116,3 @@ The project core runs without a model key. This optional endpoint synthesizes a 
 3. Install optional package: `pip install -r requirements-ai.txt`.
 4. Restart the API.
 5. Send `POST /api/ask_llm` with JSON `{ "question": "..." }`, or test it via `/docs`.
-
-Do not commit a key or put it in a `VITE_` variable. Keep API keys server-side. Optional endpoint is not exposed as a toggle in the frontend in this build; the API route is available for future integration.
